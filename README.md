@@ -61,7 +61,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-business-site/
+technigo-dian-real-estate/
 ├── index.html
 ├── js/                    # App logic
 ├── sass/
@@ -81,8 +81,8 @@ js-project-business-site/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-business-site.git
-cd js-project-business-site
+git clone https://github.com/KausarShangareeva/technigo-dian-real-estate.git
+cd technigo-dian-real-estate
 ```
 
 **2. Open it**
