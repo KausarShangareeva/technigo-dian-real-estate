@@ -1,67 +1,107 @@
+<div align="center">
+
+<br />
+
 # 🏢 Dian Real Estate
 
-Welcome to **Dian Real Estate** — a modern, interactive real estate platform where users can search, filter, and explore properties in Dubai. This project demonstrates responsive design, dynamic filtering, and interactive UI components like a burger menu and investment cards.
+### _Find a home in Dubai_
 
-This project is live on [Netlify](https://dian-eng.netlify.app/).
+<br />
+
+![HTML5](https://img.shields.io/badge/HTML5-Semantic-8D9271?style=flat-square&logo=html5&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-Modular-8D9271?style=flat-square&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-2B2B2B?style=flat-square&logo=javascript&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-Deployed-8D9271?style=flat-square&logo=netlify&logoColor=white)
+
+<br />
+
+> A real-estate website where you can filter properties in Dubai by
+> **type, district and price**, in light or dark mode.
+
+<br />
+
+🌐 **Live demo →** [dian-eng.netlify.app](https://dian-eng.netlify.app/)
+
+<br />
+
+🎓 _Built during the **Technigo JavaScript Development Bootcamp**._
+
+<br />
+
+![Dian Real Estate website](img/Screenshot-2025.png)
+
+<br />
+
+</div>
 
 ---
 
-## 🔗 Demo
+## ✨ Features
 
-Check out the live project here: [Dian Real Estate on Netlify](https://dian-eng.netlify.app/)
-
----
-
-## 📸 Screenshot
-
-![Dian Real Estate Screenshot](img/Screenshot-2025.png)
-
----
-
-## 🚀 Features
-
-- 🔍 **Search properties** by type, district, and price
-- 🏠 **Filter options**: Apartments, Villas, Penthouses, Duplexes, Offices
-- 🏙️ **District filter**: Quick selection of Dubai districts
-- 📱 **Responsive design**: Works smoothly from mobile (320px) to desktop (1600px+)
-- 🍔 **Responsive burger menu** for mobile devices
+- **🔍 Search** — by type, district and price
+- **🏠 Property types** — apartments, villas, penthouses, duplexes and offices
+- **🏙️ Investment cards** — key facts, prices and payment plans
+- **🌙 Dark mode** — switch with one click
+- **🍔 Burger menu** — easy navigation on a phone
+- **📱 Responsive** — from 320 to 1600 px
 
 ---
 
-## 📦 File Structure
+## 🧰 Tools & Tech Stack
+
+| Layer       | Tools              |
+| ----------- | ------------------ |
+| **Markup**  | HTML5              |
+| **Styling** | Sass               |
+| **Logic**   | Vanilla JavaScript |
+| **Hosting** | Netlify            |
+
+---
+
+## 📁 Project Structure
 
 ```
-📂 css/ # Stylesheets
-📂 img/ # Property images
-📂 js/ # JavaScript logic
-📂 sass/ # SASS files
-│
-├── 📁 abstracts/ # Variables, mixins, functions
-├── 📁 base/ # Base styles (reset, typography)
-├── 📁 cards/ # Card styles for properties
-├── 📁 components/ # Reusable UI components
-├── 📁 layout/ # Layout and grid styles
-└── 📁 page/ # Page-specific styles
+js-project-business-site/
+├── index.html
+├── js/                    # App logic
+├── sass/
+│   ├── abstracts/         # Variables, mixins and functions
+│   ├── base/              # Reset and typography
+│   ├── components/        # Buttons, menu and filters
+│   ├── layout/            # Page layout
+│   └── page/              # Page styles
+├── css/                   # Compiled styles
+└── img/
 ```
 
 ---
 
-## 🧠 How It Works
+## 🚀 Getting Started
 
-1. Apply **filters by type, district, or price**.
-2. The app dynamically renders **property cards** with images, price, district, and type.
-3. The layout is fully **responsive**, adapting to all screen sizes.
-4. **Burger menu** appears on mobile devices for smooth navigation.
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KausarShangareeva/js-project-business-site.git
+cd js-project-business-site
+```
+
+**2. Open it**
+
+Open `index.html` in a browser, or use Live Server in VS Code.
+
+**3. Change the styles** (optional)
+
+```bash
+npm install
+npm run sass
+```
 
 ---
 
-## ❗ Important
+<div align="center">
 
-- This project helped me **practice responsive design, DOM manipulation, and interactive UI components**.
-- Users can explore Dubai real estate, filter properties, and save favorites.
+<br />
 
----
+Create your new future in Dubai 🏢
 
-## 📄 License
-
-This project is free for educational use.
+</div>
